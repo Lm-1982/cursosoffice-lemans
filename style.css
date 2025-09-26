@@ -1,0 +1,444 @@
+/* Reset e corpo */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: #34495e;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* Container geral */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Logo */
+.logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.logo-icon {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  margin-right: 15px;
+}
+
+.circle {
+  width: 60px;
+  height: 60px;
+  background: #2980b9;
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.laptop {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 36px;
+  height: 36px;
+}
+
+.screen {
+  width: 36px;
+  height: 20px;
+  background: #f1c40f;
+  border-radius: 3px 3px 0 0;
+}
+
+.keyboard {
+  width: 36px;
+  height: 10px;
+  background: #e74c3c;
+  border-radius: 0 0 3px 3px;
+  margin-top: 4px;
+}
+
+.logo-text {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.logo-text span {
+  color: #f1c40f;
+}
+
+.logo-text strong {
+  color: #e74c3c;
+}
+
+/* Título e parágrafo */
+h1, h2, h3 {
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 20px;
+}
+
+/* Flex container para cards */
+.flex-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* Cards */
+.card {
+  background: #fff;
+  color: #000;
+  padding: 20px;
+  border-radius: 12px;
+  width: 280px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Botões gerais */
+button {
+  padding: 10px 20px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2980b9;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #1f618d;
+}
+
+button i {
+  margin-right: 5px;
+}
+
+/* Rodapé */
+footer {
+  margin-top: 40px;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+/* Estilos específicos para o quiz */
+.quiz-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  color: #000;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.quiz-container h2 {
+  color: #2980b9;
+}
+
+.questao {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.questao h3 {
+  margin-bottom: 10px;
+}
+
+.opcoes label {
+  display: block;
+  margin-bottom: 5px;
+  cursor: pointer;
+}
+
+input[type="radio"] {
+  margin-right: 10px;
+}
+
+.botoes {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.btn-limpar {
+  background-color: #e74c3c;
+}
+
+.btn-limpar:hover {
+  background-color: #c0392b;
+}
+
+.btn-finalizar {
+  background-color: #27ae60;
+}
+
+.btn-finalizar:hover {
+  background-color: #1e8449;
+}
+
+/* Responsividade */
+@media(max-width: 768px) {
+  .logo-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .logo-text {
+    font-size: 1.5rem;
+  }
+  .logo-icon {
+    width: 50px;
+    height: 50px;
+  }
+  .circle {
+    width: 50px;
+    height: 50px;
+  }
+  .laptop {
+    width: 30px;
+    height: 30px;
+    top: 10px;
+    left: 10px;
+  }
+  .screen {
+    width: 30px;
+    height: 16px;
+  }
+  .keyboard {
+    width: 30px;
+    height: 8px;
+    margin-top: 4px;
+  }
+  .card, .quiz-container {
+    width: 90%;
+  }
+  .botoes {
+    flex-direction: column;
+  }
+}
+/* Container do resultado */
+.resultado-container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: #fff;
+  color: #000;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+/* Títulos do resultado */
+.resultado-container h2 {
+  color: #2980b9;
+  margin-bottom: 10px;
+}
+
+/* Lista de erros */
+.resultado-container ul {
+  text-align: left;
+  margin: 15px 0;
+  padding-left: 20px;
+}
+
+.resultado-container li {
+  margin-bottom: 5px;
+}
+
+/* Botões */
+.resultado-container .flex-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.resultado-container button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+  color: #fff;
+}
+
+.resultado-container .btn-iniciante {
+  background-color: #f39c12;
+}
+
+.resultado-container .btn-iniciante:hover {
+  background-color: #d68910;
+}
+
+.resultado-container .btn-intermediario {
+  background-color: #27ae60;
+}
+
+.resultado-container .btn-intermediario:hover {
+  background-color: #1e8449;
+}
+
+.resultado-container .btn-avancado {
+  background-color: #2980b9;
+}
+
+.resultado-container .btn-avancado:hover {
+  background-color: #1f618d;
+}
+
+.resultado-container .btn-refazer {
+  background-color: #e74c3c;
+}
+
+.resultado-container .btn-refazer:hover {
+  background-color: #c0392b;
+}
+
+/* Responsividade */
+@media(max-width: 768px) {
+  .resultado-container {
+    width: 90%;
+    padding: 15px 20px;
+  }
+  .resultado-container .flex-container {
+    flex-direction: column;
+  }
+  .resultado-container button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
+/* Container de cursos */
+.cursos-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px 30px;
+  text-align: center;
+}
+
+/* Títulos */
+.cursos-container h2 {
+  color: #2980b9;
+  margin-bottom: 20px;
+}
+
+/* Cards de cursos */
+.cursos-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Card individual */
+.curso-card {
+  background: #fff;
+  color: #000;
+  padding: 20px;
+  border-radius: 12px;
+  width: 280px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.curso-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Botões dentro dos cards */
+.curso-card button {
+  padding: 10px 20px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+  color: #fff;
+}
+
+.btn-word {
+  background-color: #2980b9;
+}
+
+.btn-word:hover {
+  background-color: #1f618d;
+}
+
+.btn-excel {
+  background-color: #27ae60;
+}
+
+.btn-excel:hover {
+  background-color: #1e8449;
+}
+
+.btn-voltar {
+  background-color: #e74c3c;
+}
+
+.btn-voltar:hover {
+  background-color: #c0392b;
+  margin-top: 20px;
+}
+
+/* Flex container para os botões */
+.cursos-container .flex-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+/* Responsividade */
+@media(max-width: 768px) {
+  .cursos-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .curso-card {
+    width: 90%;
+  }
+
+  .cursos-container .flex-container {
+    flex-direction: column;
+  }
+
+  .cursos-container button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}

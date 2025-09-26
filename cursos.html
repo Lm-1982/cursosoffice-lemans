@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lemans Cursos - Cursos Disponíveis</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Logo -->
+    <div class="logo-container">
+      <div class="logo-icon">
+        <div class="circle"></div>
+        <div class="laptop">
+          <div class="screen"></div>
+          <div class="keyboard"></div>
+        </div>
+      </div>
+      <div class="logo-text">
+        <span>Lemans</span> <strong>Cursos</strong>
+      </div>
+    </div>
+
+    <h1>Cursos Disponíveis</h1>
+    <p>Escolha seu nível e acesse os cursos de Word e Excel.</p>
+
+    <!-- Cards de níveis -->
+    <div class="cursos-cards">
+      <!-- Iniciante -->
+      <div class="curso-card">
+        <h3>Iniciante</h3>
+        <p>Aprenda os conceitos básicos de Word e Excel.</p>
+        <button class="btn-word" onclick="window.open('https://www.youtube.com/watch?v=59lDXVkqlqQ&list=PLHz_AreHm4dkxM_0dinX7l_WUxpG-VrC-','_blank')">
+          Word
+        </button>
+        <button class="btn-excel" onclick="window.open('https://www.youtube.com/watch?v=ZVURQLXZtIc&list=PLHz_AreHm4dkRZoc0-i4sQeot_62qKi4a')">
+          Excel
+        </button>
+      </div>
+
+      <!-- Intermediário -->
+      <div class="curso-card">
+        <h3>Intermediário</h3>
+        <p>Aprofunde seus conhecimentos em Word e Excel.</p>
+        <button class="btn-word" onclick="window.open('https://www.youtube.com/watch?v=qVoiU4MMCZ8&list=PLeDIPXJMO1NNdOsOmDumEaN_8rwhma-Qz')">
+          Word
+        </button>
+        <button class="btn-excel" onclick="window.open('https://www.youtube.com/watch?v=eOHdsBkW36U&list=PL-Lmz5Izer-ZgEBN9Nmbup98YqNOGnz_f')">
+          Excel
+        </button>
+      </div>
+
+      <!-- Avançado -->
+      <div class="curso-card">
+        <h3>Avançado</h3>
+        <p>Domine recursos avançados de Word e Excel.</p>
+        <button class="btn-word" onclick="window.open('https://www.youtube.com/watch?v=nqhJiZvNC-0&list=PLBhczrkVdbMdIjGrLPU4Q0lbrx9IBa_KA&index=1')">
+          Word
+        </button>
+        <button class="btn-excel" onclick="window.open('https://www.youtube.com/watch?v=OCShH-8cAUQ&list=PL-QAz5R5Rlm4IWX_sDPOwumEhh90-B61N')">
+          Excel
+        </button>
+      </div>
+    </div>
+
+    <!-- Botão de retorno à página inicial -->
+    <div class="flex-container">
+      <button class="btn-voltar" onclick="window.location.href='index.html'">
+        <i class="fas fa-home"></i> Voltar à Página Inicial
+      </button>
+    </div>
+
+  </div>
+</body>
+</html>
